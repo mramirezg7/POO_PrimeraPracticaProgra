@@ -94,7 +94,7 @@ public class CuentaDebito {
 
     public String toString(){
         return "\nNúmero de Cuenta: " + numeroCuenta + "\n" +
-                "Saldo: " + saldo + "\n" +
+                "Saldo: $" + saldo + "\n" +
                 "Estado: " + estaActiva + "\n" +
                 "Porcentaje de Intereses: " + porcentajeIntereses + "\n" +
                 "Cliente: " + cliente.getNombreCompleto() + ".\n";

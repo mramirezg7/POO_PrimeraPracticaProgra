@@ -99,7 +99,7 @@ public class CuentaCredito {
     //toString
     public String toString(){
         return "Numero de cuenta: " + numeroCuenta + "\n" +
-                "Saldo: " + saldo + "\n" +
+                "Saldo: $" + saldo + "\n" +
                 "Estado: " + estaActiva + "\n" +
                 "Límite de Crédito: " + limiteCredito  + "\n" +
                 "Tipo: " + tipo + "\n" +

@@ -69,9 +69,8 @@ public class Cliente {
     public void setDireccion(String nuevaDireccion) {
         direccion = nuevaDireccion;
     }
-    //Métodos
 
-    //Hay que hacer algo para validar la contraseña con el equals
+    //Métodos
 
     //toString
     public String toString(){
